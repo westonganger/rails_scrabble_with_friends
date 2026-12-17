@@ -1,5 +1,3 @@
-require_dependency "scrabble_with_friends/application_controller"
-
 module ScrabbleWithFriends
   class GamesController < ApplicationController
     before_action :authenticate_user!
